@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090818"/>
+      <stop offset="100%" stop-color="#131129"/>
+    </linearGradient>
+    <linearGradient id="accent2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <radialGradient id="g2" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg2)"/>
+  <rect width="800" height="450" fill="url(#g2)"/>
+
+  <!-- Subtle Grid -->
+  <g stroke="#262344" stroke-width="1" opacity="0.4">
+    <path d="M0 90 H800 M0 180 H800 M0 270 H800 M0 360 H800"/>
+    <path d="M160 0 V450 M320 0 V450 M480 0 V450 M640 0 V450"/>
+  </g>
+
+  <!-- Window Frame -->
+  <rect x="44" y="34" width="712" height="382" rx="18" fill="#0f0e22" fill-opacity="0.94" stroke="#2d2952" stroke-width="1.5"/>
+  <rect x="44" y="34" width="712" height="44" rx="18" fill="#171530"/>
+  <rect x="44" y="62" width="712" height="16" fill="#171530"/>
+  <line x1="44" y1="78" x2="756" y2="78" stroke="#2d2952"/>
+
+  <circle cx="72" cy="56" r="5" fill="#ef4444" opacity="0.8"/>
+  <circle cx="90" cy="56" r="5" fill="#f59e0b" opacity="0.8"/>
+  <circle cx="108" cy="56" r="5" fill="#10b981" opacity="0.8"/>
+  <text x="132" y="60" font-family="monospace" font-size="12" fill="#a5b4fc">U-NET // ResNet50 Encoder Pipeline</text>
+
+  <!-- Stage 1: Input Image -->
+  <rect x="74" y="114" width="150" height="186" rx="12" fill="#171530" stroke="#312e81"/>
+  <text x="149" y="140" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#c7d2fe">1. PREPROCESSING</text>
+  <rect x="96" y="156" width="106" height="92" rx="8" fill="#0c0b1d" stroke="#4f46e5" stroke-opacity="0.5"/>
+  <ellipse cx="149" cy="202" rx="34" ry="24" fill="#a855f7" fill-opacity="0.22" stroke="#c084fc" stroke-width="1.5"/>
+  <path d="M128 202 Q149 184 170 202 Q149 220 128 202 Z" fill="#ec4899" fill-opacity="0.28"/>
+  <text x="149" y="276" text-anchor="middle" font-family="monospace" font-size="10" fill="#94a3b8">Oral Image Input</text>
+
+  <!-- Arrow 1 -->
+  <path d="M234 207 H268" stroke="url(#accent2)" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="268,202 278,207 268,212" fill="#6366f1"/>
+
+  <!-- Stage 2: U-Net + ResNet50 Architecture -->
+  <rect x="286" y="114" width="228" height="186" rx="12" fill="#171530" stroke="#7c3aed" stroke-opacity="0.6"/>
+  <text x="400" y="140" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#e9d5ff">2. U-NET + RESNET50</text>
+
+  <!-- U-Net U shape blocks -->
+  <rect x="312" y="160" width="24" height="72" rx="4" fill="#6366f1" fill-opacity="0.8"/>
+  <rect x="344" y="182" width="24" height="58" rx="4" fill="#8b5cf6" fill-opacity="0.8"/>
+  <rect x="376" y="212" width="48" height="32" rx="4" fill="#a855f7"/>
+  <rect x="432" y="182" width="24" height="58" rx="4" fill="#3b82f6" fill-opacity="0.85"/>
+  <rect x="464" y="160" width="24" height="72" rx="4" fill="#06b6d4" fill-opacity="0.85"/>
+
+  <!-- Skip connections -->
+  <line x1="336" y1="176" x2="464" y2="176" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="368" y1="198" x2="432" y2="198" stroke="#c084fc" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="400" y="276" text-anchor="middle" font-family="monospace" font-size="10" fill="#a5b4fc">Encoder-Decoder Segmentation</text>
+
+  <!-- Arrow 2 -->
+  <path d="M524 207 H558" stroke="url(#accent2)" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="558,202 568,207 558,212" fill="#06b6d4"/>
+
+  <!-- Stage 3: Segmentation Mask & Flask -->
+  <rect x="576" y="114" width="150" height="186" rx="12" fill="#171530" stroke="#06b6d4" stroke-opacity="0.5"/>
+  <text x="651" y="140" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#a5f3fc">3. FLASK OUTPUT</text>
+  <rect x="598" y="156" width="106" height="92" rx="8" fill="#0c0b1d" stroke="#06b6d4" stroke-opacity="0.5"/>
+  <ellipse cx="651" cy="202" rx="34" ry="24" fill="#0f172a" stroke="#334155"/>
+  <path d="M634 198 Q652 182 666 200 Q652 218 634 198 Z" fill="#22d3ee" fill-opacity="0.65" stroke="#67e8f9" stroke-width="1.5"/>
+  <text x="651" y="276" text-anchor="middle" font-family="monospace" font-size="10" fill="#67e8f9">Segmentation Mask</text>
+
+  <!-- Bottom Tech Strip -->
+  <rect x="74" y="324" width="652" height="62" rx="12" fill="#14122b" stroke="#2d2952"/>
+  <text x="98" y="350" font-family="sans-serif" font-size="12" font-weight="700" fill="#f1f5f9">Deep Learning Inference Stack</text>
+  <text x="98" y="370" font-family="monospace" font-size="11" fill="#94a3b8">TensorFlow / Keras  •  ResNet50 Backbone  •  Flask Web Interface  •  Google Colab</text>
+</svg>

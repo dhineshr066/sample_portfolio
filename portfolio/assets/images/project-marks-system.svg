@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a15"/>
+      <stop offset="100%" stop-color="#11182c"/>
+    </linearGradient>
+    <radialGradient id="g4" cx="70%" cy="70%" r="55%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg4)"/>
+  <rect width="800" height="450" fill="url(#g4)"/>
+
+  <!-- Console Window -->
+  <rect x="44" y="34" width="420" height="382" rx="16" fill="#0a0f1e" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="44" y="34" width="420" height="42" rx="16" fill="#11182d"/>
+  <rect x="44" y="60" width="420" height="16" fill="#11182d"/>
+  <line x1="44" y1="76" x2="464" y2="76" stroke="#1e293b"/>
+  <circle cx="70" cy="55" r="5" fill="#ef4444" opacity="0.8"/>
+  <circle cx="88" cy="55" r="5" fill="#f59e0b" opacity="0.8"/>
+  <circle cx="106" cy="55" r="5" fill="#10b981" opacity="0.8"/>
+  <text x="128" y="59" font-family="monospace" font-size="11" fill="#94a3b8">MarksManager.java — CLI</text>
+
+  <g font-family="monospace" font-size="12">
+    <text x="68" y="108" fill="#38bdf8">=== MARKS MANAGEMENT SYSTEM ===</text>
+    <text x="68" y="140" fill="#cbd5e1">[1] Add Student Record</text>
+    <text x="68" y="166" fill="#cbd5e1">[2] View Student Marks</text>
+    <text x="68" y="192" fill="#cbd5e1">[3] Update Subject Scores</text>
+    <text x="68" y="218" fill="#cbd5e1">[4] Delete Student Record</text>
+    <text x="68" y="244" fill="#cbd5e1">[5] Evaluate Pass / Fail Status</text>
+    <line x1="68" y1="268" x2="438" y2="268" stroke="#1e293b"/>
+    <text x="68" y="296" fill="#a855f7">&gt; Executing JDBC PreparedStatement</text>
+    <text x="68" y="324" fill="#10b981">✔ Connected to MySQL Database</text>
+    <text x="68" y="352" fill="#67e8f9">✔ CRUD Operation Verified</text>
+    <text x="68" y="380" fill="#94a3b8">&gt; Status: Pass/Fail Calculation Ready_</text>
+  </g>
+
+  <!-- Right Panel: MySQL Schema Card -->
+  <rect x="484" y="34" width="272" height="382" rx="16" fill="#0d1426" stroke="#3b82f6" stroke-opacity="0.4" stroke-width="1.5"/>
+  <text x="508" y="68" font-family="sans-serif" font-size="13" font-weight="700" fill="#f1f5f9">MYSQL TABLE SCHEMA</text>
+  <line x1="508" y1="84" x2="732" y2="84" stroke="#1e293b"/>
+
+  <rect x="508" y="104" width="224" height="220" rx="10" fill="#090e1c" stroke="#1e293b"/>
+  <rect x="508" y="104" width="224" height="34" rx="10" fill="#172554"/>
+  <text x="524" y="126" font-family="monospace" font-size="12" font-weight="700" fill="#93c5fd">student_marks</text>
+
+  <g font-family="monospace" font-size="11">
+    <text x="524" y="164" fill="#fbbf24">PK</text>
+    <text x="550" y="164" fill="#e2e8f0">student_id</text>
+    <text x="664" y="164" fill="#64748b">INT</text>
+
+    <text x="550" y="194" fill="#e2e8f0">student_name</text>
+    <text x="664" y="194" fill="#64748b">VARCHAR</text>
+
+    <text x="550" y="224" fill="#e2e8f0">subject_marks</text>
+    <text x="664" y="224" fill="#64748b">INT</text>
+
+    <text x="550" y="254" fill="#e2e8f0">total_score</text>
+    <text x="664" y="254" fill="#64748b">INT</text>
+
+    <text x="550" y="284" fill="#e2e8f0">result_status</text>
+    <text x="664" y="284" fill="#67e8f9">VARCHAR</text>
+  </g>
+
+  <rect x="508" y="344" width="106" height="36" rx="8" fill="#172554" stroke="#3b82f6" stroke-opacity="0.5"/>
+  <text x="561" y="367" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#93c5fd">Java</text>
+
+  <rect x="626" y="344" width="106" height="36" rx="8" fill="#083344" stroke="#06b6d4" stroke-opacity="0.5"/>
+  <text x="679" y="367" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#67e8f9">MySQL</text>
+</svg>
